@@ -30,6 +30,11 @@ scene. Light streams through the dark, murky water, highlighting carvings and fi
 ![ComfyUI_00034_](https://github.com/user-attachments/assets/d56a3831-1c5b-422d-99d3-5cd9eeab463b)
 
 ***
+# A picture of street with trees in fall colors and leaves on the ground
+![IMG-20250211-WA0000](https://github.com/user-attachments/assets/63df5e9e-bbb9-4d01-b150-1309b415a4c1)
+
+
+***
 Before starting the project is based on Image generation(Internship Based).
 Entitled with _**"IMAGE GENERATION USING STABLE DIFFUSION AND COMFY UI"**_
 Requirements: You should have a good Pc/Laptop with minimum of 8GB Ram or A Nvidia GPU with updated drivers.
