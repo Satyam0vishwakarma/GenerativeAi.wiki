@@ -1,3 +1,35 @@
+Some sample Generated Images : 
+***
+# An ancient underwater temple with divine idols and a diver exploring the
+scene. Light streams through the dark, murky water, highlighting carvings and fish swimming around. The scene is serene and mystical.
+![ComfyUI_00003_](https://github.com/user-attachments/assets/8082c78e-92c8-40cd-8649-3b797fbf4e7f)
+
+***
+# A group of swans flying on the top of river
+![ComfyUI_00006_](https://github.com/user-attachments/assets/c0f7ec93-6f22-444d-835c-eeb5e7ad47f7)
+
+***
+# A misty forest at dawn , with sunlight streaming through the trees.
+![ComfyUI_00022_](https://github.com/user-attachments/assets/d31f4bea-90ec-4fb7-aba5-a4316f5b5c30)
+***
+# A wide-open field under a brilliant star-filled sky, with the Milky Way clearly visible.
+![ComfyUI_00025_](https://github.com/user-attachments/assets/782331b9-0d2b-4e5c-ae3b-d4683d975977)
+***
+# A snowy village under the clear sky attached to the snow mountains.
+![ComfyUI_00029_](https://github.com/user-attachments/assets/eaac5019-0ffc-4d7a-ba47-e4d1351a49bd)
+![ComfyUI_00030_](https://github.com/user-attachments/assets/c034f21d-3fa1-4739-a8c0-94cb660fef8e)
+![ComfyUI_00031_](https://github.com/user-attachments/assets/19a45ecd-4053-4bad-80e1-2670823079c3)
+***
+# A stunning nebula stretching across the night sky, with vibrant swirls of purples, blues, reds, and golds. The stars scattered throughout create a dazzling cosmic dance, painting a breath-taking masterpiece in space.
+![ComfyUI_00032_](https://github.com/user-attachments/assets/51b65532-bbd2-48e1-8690-723a5b526572)
+***
+# The Egyptian pyramids standing tall in the desert, with a cloudless sky overhead
+![ComfyUI_00033_](https://github.com/user-attachments/assets/9c4ae08f-1f17-4ad8-a00f-e5c47386862d)
+***
+# A playful kitten chasing a ball of yarn
+![ComfyUI_00034_](https://github.com/user-attachments/assets/d56a3831-1c5b-422d-99d3-5cd9eeab463b)
+
+***
 Before starting the project is based on Image generation(Internship Based).
 Entitled with _**"IMAGE GENERATION USING STABLE DIFFUSION AND COMFY UI"**_
 Requirements: You should have a good Pc/Laptop with minimum of 8GB Ram or A Nvidia GPU with updated drivers.
@@ -74,10 +106,5 @@ VAE Decode: Decodes the denoised latent image output from KSampler into ordinary
 Empty Latent Image: Provides an empty latent image as input for workflows that generate images from scratch.
 
 Image to Image Workflow: Uses an initial image and text prompt to guide the generation of new images.
-
-.....
-
-Some sample Generated Images:
-
 
 The project uses the stable diffusions model and comfy UI. The Comfy UI is a for User interface and the stable diffusion model act as brain of the project.
